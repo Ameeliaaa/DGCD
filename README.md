@@ -146,12 +146,11 @@ If you find this project useful in your research, please cite:
 @ARTICLE{11556424,
   author={Sun, Yongqi and Quan, Yujun and Yu, Anzhu and Su, Yu and Li, Xin and Dai, Chenguang and Liu, Xuanguang and Zhong, Yanfei},
   journal={IEEE Transactions on Geoscience and Remote Sensing},
-  title={Relative Depth Guided Cross Domain Semantic Segmentation for High Resolution Satellite Remote Sensing Images},
+  title={Relative Depth-Guided Cross-Domain Semantic Segmentation for High-Resolution Satellite Remote Sensing Images},
   year={2026},
-  volume={},
+  volume={64},
   number={},
-  pages={1-1},
-  keywords={Modeling;Remote sensing;Semantic segmentation;Training;Dams;Conferences;Educational institutions;Computers;Computer vision;Buildings;Semantic segmentation;cross domain;relative depth;satellite remote sensing images;high-resolution},
-  doi={10.1109/TGRS.2026.3701909}
-}
+  pages={5626118-5626118},
+  keywords={Modeling;Remote sensing;Semantic segmentation;Training;Dams;Conferences;Educational institutions;Computers;Computer vision;Buildings;Cross-domain;high-resolution;relative depth;satellite remote sensing images;semantic segmentation},
+  doi={10.1109/TGRS.2026.3701909}}
 ```
